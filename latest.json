@@ -12,7 +12,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T04:44:45.216118",
+    "last_updated": "2026-12-05T13:51:37.915217",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.4.0"
@@ -230,7 +230,7 @@
     "p_max": 934,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-05T04:44:45.214959",
+    "calculation_timestamp": "2026-12-05T13:51:37.914623",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 7,
@@ -562,8 +562,8 @@
       "date": "2026-12-05T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "Warmup\n- 15m ramp 45-65% 85rpm\n\nMain Set\n\n-245m 60%\n\nCooldown\n- 10m ramp 65-45%",
-      "planned_tss": 158,
+      "description": "Warmup\n- 9m ramp 93-134w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 7m 134-155w 88rpm\n- Pickup 92rpm 1m30 157-169w 92rpm\n\nMain Set\n- Endurance 88rpm 11m 134-155w 88rpm\n\nCooldown\n- 6m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 206]",
+      "planned_tss": 47,
       "duration_hours": 0.0
     },
     {
@@ -571,8 +571,8 @@
       "date": "2026-12-06T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "Warmup\n- 9m ramp 93-134w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 7m 134-155w 88rpm\n- Pickup 92rpm 1m30 157-169w 92rpm\n\nMain Set\n- Endurance 88rpm 11m 134-155w 88rpm\n\nCooldown\n- 6m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 206]",
-      "planned_tss": 47,
+      "description": "Warmup\n- 15m ramp 45-65% 85rpm\n\nMain Set\n\n-245m 60%\n\nCooldown\n- 10m ramp 65-45%",
+      "planned_tss": 158,
       "duration_hours": 0.0
     },
     {
