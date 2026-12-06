@@ -12,7 +12,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T21:47:49.368382",
+    "last_updated": "2026-12-06T03:04:14.367084",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.4.0"
@@ -31,7 +31,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-04",
-    "age_days": 62,
+    "age_days": 63,
     "total_months": 28,
     "history_confidence": "high"
   },
@@ -51,11 +51,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 69.25,
-      "atl": 62.88,
-      "tsb": 6.37,
-      "ramp_rate": -3.57,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 67.62,
+      "atl": 54.51,
+      "tsb": 13.11,
+      "ramp_rate": -3.48,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "ftp_outdoor": 206,
@@ -66,24 +66,24 @@
       "w_prime": 17780,
       "w_prime_kj": 17.8,
       "p_max": 934,
-      "vo2max": 55.0
+      "vo2max": null
     },
     "current_metrics": {
       "weight_kg": 67.0,
-      "resting_hr": 54,
+      "resting_hr": 58,
       "hrv": null,
       "sleep_quality": null,
-      "sleep_hours": 6.79
+      "sleep_hours": null
     }
   },
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 65.3,
+    "rhr_baseline_7d": 66.3,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 69.2,
+    "rhr_baseline_28d": 69.7,
     "latest_hrv": null,
-    "latest_rhr": 54,
+    "latest_rhr": null,
     "acwr": 0.82,
     "acwr_interpretation": "optimal",
     "monotony": 1.34,
@@ -182,12 +182,12 @@
       "completed_days": 5,
       "matched_days": 5,
       "planned_dates": [
-        "2026-11-29",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
       "completed_dates": [
         "2026-12-01",
@@ -197,10 +197,9 @@
         "2026-12-05"
       ]
     },
-    "phase_detected": "Taper",
+    "phase_detected": "Recovery",
     "phase_triggers": [
-      "TSB 6.37 positive",
-      "CTL stable/declining"
+      "TSB 13.11 > +10"
     ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
@@ -222,17 +221,17 @@
     "w_prime_kj": 17.8,
     "p_max": 934,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": 55.0,
-    "calculation_timestamp": "2026-12-05T21:47:49.367633",
+    "vo2max": null,
+    "calculation_timestamp": "2026-12-06T03:04:14.366661",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 7,
+      "rhr_data_points": 6,
       "activities_7d": 5,
       "activities_28d": 18,
       "planned_workouts_7d": 6,
       "ftp_history_days": {
-        "indoor": 291,
-        "outdoor": 291
+        "indoor": 292,
+        "outdoor": 292
       }
     }
   },
@@ -495,21 +494,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-11-29",
-      "weight_kg": null,
-      "resting_hr": 63,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": 11.82,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
-    {
       "date": "2026-11-30",
       "weight_kg": null,
       "resting_hr": 58,
@@ -587,7 +571,7 @@
     {
       "date": "2026-12-05",
       "weight_kg": null,
-      "resting_hr": 54,
+      "resting_hr": 58,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": 6.79,
@@ -598,20 +582,26 @@
       "soreness": null,
       "avg_sleeping_hr": null,
       "vo2max": 55.0
+    },
+    {
+      "date": "2026-12-06",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
     }
   ],
   "planned_workouts": [
     {
       "id": "event_1",
-      "date": "2026-12-05T09:00:00",
-      "name": "Planned Workout",
-      "type": "WORKOUT",
-      "description": "Warmup\n- 9m ramp 93-134w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 7m 134-155w 88rpm\n- Pickup 92rpm 1m30 157-169w 92rpm\n\nMain Set\n- Endurance 88rpm 11m 134-155w 88rpm\n\nCooldown\n- 6m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 206]",
-      "planned_tss": 47,
-      "duration_hours": 0.0
-    },
-    {
-      "id": "event_2",
       "date": "2026-12-06T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -620,7 +610,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_3",
+      "id": "event_2",
       "date": "2026-12-07T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -629,7 +619,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_4",
+      "id": "event_3",
       "date": "2026-12-08T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -638,7 +628,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_5",
+      "id": "event_4",
       "date": "2026-12-10T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -647,7 +637,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_6",
+      "id": "event_5",
       "date": "2026-12-12T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -656,7 +646,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_7",
+      "id": "event_6",
       "date": "2026-12-13T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -665,7 +655,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_8",
+      "id": "event_7",
       "date": "2026-12-14T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -674,7 +664,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_9",
+      "id": "event_8",
       "date": "2026-12-15T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -683,7 +673,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_10",
+      "id": "event_9",
       "date": "2026-12-17T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -692,7 +682,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_11",
+      "id": "event_10",
       "date": "2026-12-19T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -701,7 +691,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_12",
+      "id": "event_11",
       "date": "2026-12-20T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -710,7 +700,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_13",
+      "id": "event_12",
       "date": "2026-12-21T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -719,7 +709,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_14",
+      "id": "event_13",
       "date": "2026-12-22T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -728,7 +718,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_15",
+      "id": "event_14",
       "date": "2026-12-24T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -737,12 +727,21 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_16",
+      "id": "event_15",
       "date": "2026-12-26T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
       "description": "Warmup\n- 15m ramp 45-65% 85rpm\n\nMain Set\n- Settle In 85rpm 25m 65% 85rpm\n- Build 88rpm 25m 67% 88rpm\n- Upper 90rpm 25m 70-74% 90rpm\n- Cruise 88rpm 25m 70-74% 88rpm\n\nCooldown\n- 10m ramp 65-45%\n\n[Weekly Plan - Recovery \u00b7 type:endurance \u00b7 v:1]",
       "planned_tss": 93,
+      "duration_hours": 0.0
+    },
+    {
+      "id": "event_16",
+      "date": "2026-12-27T09:00:00",
+      "name": "Planned Workout",
+      "type": "WORKOUT",
+      "description": "Warmup\n- 11m ramp 45-65% 85rpm\n\nMain Set\n- Settle In 85rpm 8m 65-70% 85rpm\n- Steady 88rpm 48m 70% 88rpm\n\nCooldown\n- 8m ramp 65-45%\n\n[Weekly Plan - Recovery \u00b7 type:longAerobic \u00b7 v:1]",
+      "planned_tss": 56,
       "duration_hours": 0.0
     }
   ],
@@ -751,6 +750,6 @@
     "total_tss": 341,
     "activities_count": 5,
     "avg_hrv": null,
-    "avg_resting_hr": 65.3
+    "avg_resting_hr": 66.3
   }
 }
