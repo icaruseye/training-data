@@ -12,12 +12,21 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-06T20:20:00.609802",
+    "last_updated": "2026-12-07T01:59:35.493569",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.4.0"
   },
   "alerts": [
+    {
+      "metric": "acwr",
+      "value": 1.33,
+      "severity": "warning",
+      "threshold": "0.8 / 1.3",
+      "context": "ACWR 1.33 at edge of optimal range. Monitor closely. Alarm at 0.75/1.35.",
+      "persistence_days": null,
+      "tier": 2
+    },
     {
       "metric": "tid_distribution",
       "value": "Pyramidal",
@@ -31,7 +40,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-04",
-    "age_days": 63,
+    "age_days": 64,
     "total_months": 28,
     "history_confidence": "high"
   },
@@ -57,10 +66,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 73.74,
-      "atl": 89.12,
-      "tsb": -15.38,
-      "ramp_rate": 2.64,
+      "ctl": 72.0,
+      "atl": 77.26,
+      "tsb": -5.26,
+      "ramp_rate": 2.57,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -72,11 +81,11 @@
       "w_prime": 17780,
       "w_prime_kj": 17.8,
       "p_max": 934,
-      "vo2max": 55.0
+      "vo2max": null
     },
     "current_metrics": {
       "weight_kg": 67.0,
-      "resting_hr": 58,
+      "resting_hr": 93,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null
@@ -85,13 +94,13 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 66.3,
+    "rhr_baseline_7d": 72.2,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 69.7,
+    "rhr_baseline_28d": 71.0,
     "latest_hrv": null,
     "latest_rhr": null,
-    "acwr": 1.24,
-    "acwr_interpretation": "optimal",
+    "acwr": 1.33,
+    "acwr_interpretation": "caution",
     "monotony": 1.05,
     "monotony_interpretation": "normal",
     "primary_sport": "cycling",
@@ -103,7 +112,7 @@
     "stress_tolerance": 6.0,
     "load_recovery_ratio": null,
     "tss_7d_total": 601.0,
-    "tss_28d_total": 1932.0,
+    "tss_28d_total": 1807.0,
     "zone_distribution_7d": {
       "z1_hours": 1.89,
       "z2_hours": 5.62,
@@ -141,22 +150,22 @@
       "sport": "cycling"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 98084,
-      "z2_seconds": 13546,
-      "z3_seconds": 20190,
-      "z1_pct": 74.4,
-      "z2_pct": 10.3,
-      "z3_pct": 15.3,
+      "z1_seconds": 95413,
+      "z2_seconds": 12282,
+      "z3_seconds": 17499,
+      "z1_pct": 76.2,
+      "z2_pct": 9.8,
+      "z3_pct": 14.0,
       "polarization_index": 2.04,
       "classification": "Polarized"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 98084,
-      "z2_seconds": 13546,
-      "z3_seconds": 20190,
-      "z1_pct": 74.4,
-      "z2_pct": 10.3,
-      "z3_pct": 15.3,
+      "z1_seconds": 95413,
+      "z2_seconds": 12282,
+      "z3_seconds": 17499,
+      "z1_pct": 76.2,
+      "z2_pct": 9.8,
+      "z3_pct": 14.0,
       "polarization_index": 2.04,
       "classification": "Polarized",
       "sport": "cycling"
@@ -204,10 +213,10 @@
         "2026-12-06"
       ]
     },
-    "phase_detected": "Build",
+    "phase_detected": "Peak",
     "phase_triggers": [
-      "ACWR 1.24 in 0.8-1.3",
-      "Hard days 3/week >= 2"
+      "ACWR 1.33 >= 1.0",
+      "Hard days 3/week >= 3"
     ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
@@ -229,17 +238,17 @@
     "w_prime_kj": 17.8,
     "p_max": 934,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": 55.0,
-    "calculation_timestamp": "2026-12-06T20:20:00.609218",
+    "vo2max": null,
+    "calculation_timestamp": "2026-12-07T01:59:35.492780",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 6,
       "activities_7d": 7,
-      "activities_28d": 20,
+      "activities_28d": 19,
       "planned_workouts_7d": 6,
       "ftp_history_days": {
-        "indoor": 292,
-        "outdoor": 292
+        "indoor": 293,
+        "outdoor": 293
       }
     }
   },
@@ -604,21 +613,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-11-30",
-      "weight_kg": null,
-      "resting_hr": 58,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": 6.12,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
-    {
       "date": "2026-12-01",
       "weight_kg": null,
       "resting_hr": 59,
@@ -696,6 +690,21 @@
     {
       "date": "2026-12-06",
       "weight_kg": null,
+      "resting_hr": 93,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": 6.38,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": 55.0
+    },
+    {
+      "date": "2026-12-07",
+      "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -706,21 +715,12 @@
       "fatigue": null,
       "soreness": null,
       "avg_sleeping_hr": null,
-      "vo2max": 55.0
+      "vo2max": null
     }
   ],
   "planned_workouts": [
     {
       "id": "event_1",
-      "date": "2026-12-06T09:00:00",
-      "name": "Planned Workout",
-      "type": "WORKOUT",
-      "description": "Warmup\n- 15m ramp 45-65% 85rpm\n\nMain Set\n\n-245m 60%\n\nCooldown\n- 10m ramp 65-45%",
-      "planned_tss": 158,
-      "duration_hours": 0.0
-    },
-    {
-      "id": "event_2",
       "date": "2026-12-08T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -729,7 +729,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_3",
+      "id": "event_2",
       "date": "2026-12-09T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -738,7 +738,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_4",
+      "id": "event_3",
       "date": "2026-12-10T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -747,7 +747,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_5",
+      "id": "event_4",
       "date": "2026-12-11T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -756,7 +756,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_6",
+      "id": "event_5",
       "date": "2026-12-12T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -765,7 +765,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_7",
+      "id": "event_6",
       "date": "2026-12-13T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -774,7 +774,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_8",
+      "id": "event_7",
       "date": "2026-12-15T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -783,7 +783,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_9",
+      "id": "event_8",
       "date": "2026-12-16T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -792,7 +792,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_10",
+      "id": "event_9",
       "date": "2026-12-17T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -801,7 +801,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_11",
+      "id": "event_10",
       "date": "2026-12-18T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -810,7 +810,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_12",
+      "id": "event_11",
       "date": "2026-12-19T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -819,7 +819,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_13",
+      "id": "event_12",
       "date": "2026-12-20T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -828,7 +828,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_14",
+      "id": "event_13",
       "date": "2026-12-22T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -837,7 +837,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_15",
+      "id": "event_14",
       "date": "2026-12-23T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -846,7 +846,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_16",
+      "id": "event_15",
       "date": "2026-12-24T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -855,7 +855,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_17",
+      "id": "event_16",
       "date": "2026-12-25T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -864,7 +864,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_18",
+      "id": "event_17",
       "date": "2026-12-26T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -873,7 +873,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_19",
+      "id": "event_18",
       "date": "2026-12-27T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -887,6 +887,6 @@
     "total_tss": 601,
     "activities_count": 7,
     "avg_hrv": null,
-    "avg_resting_hr": 66.3
+    "avg_resting_hr": 72.2
   }
 }
