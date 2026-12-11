@@ -5,40 +5,30 @@
     "extended_data_note": "ACWR and baselines calculated from 28 days of data",
     "capability_metrics_note": "The 'capability' block in derived_metrics contains durability trend (aggregate decoupling 7d/28d) and TID comparison (7d vs 28d distribution drift). These measure HOW the athlete expresses fitness, not just load. Use these for coaching context alongside traditional load metrics. Durability trend direction matters more than absolute values.",
     "quick_stats": {
-      "total_training_hours": 9.16,
+      "total_training_hours": 9.06,
       "total_activities": 6,
-      "total_tss": 477
+      "total_tss": 533
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-10T10:44:20.573106",
+    "last_updated": "2026-12-11T03:55:31.545010",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.4.0"
   },
-  "alerts": [
-    {
-      "metric": "tid_distribution",
-      "value": 1.99,
-      "severity": "warning",
-      "threshold": "7d PI < 2.0, 28d PI >= 2.0",
-      "context": "Acute depolarization: 7d PI 1.99 vs 28d PI 2.07. Grey zone or threshold work displacing polarized structure.",
-      "persistence_days": null,
-      "tier": 3
-    }
-  ],
+  "alerts": [],
   "history": {
     "available": true,
     "last_generated": "2026-10-04",
-    "age_days": 67,
+    "age_days": 68,
     "total_months": 28,
     "history_confidence": "high"
   },
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 9.16,
+    "total_duration_decimal_hours": 9.06,
     "total_activities": 6,
     "by_activity_type": {
       "Ride": {
@@ -48,19 +38,19 @@
         "distance_km": 138.3
       },
       "VirtualRide": {
-        "duration_decimal_hours": 4.61,
+        "duration_decimal_hours": 4.51,
         "count": 4,
-        "tss": 217,
-        "distance_km": 136.7
+        "tss": 273,
+        "distance_km": 136.1
       }
     }
   },
   "current_status": {
     "fitness": {
-      "ctl": 69.63,
-      "atl": 62.12,
-      "tsb": 7.51,
-      "ramp_rate": 1.63,
+      "ctl": 70.54,
+      "atl": 66.66,
+      "tsb": 3.88,
+      "ramp_rate": 2.05,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -76,7 +66,7 @@
     },
     "current_metrics": {
       "weight_kg": 67.0,
-      "resting_hr": 56,
+      "resting_hr": 107,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null
@@ -85,79 +75,79 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 70.5,
+    "rhr_baseline_7d": 78.3,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 72.7,
+    "rhr_baseline_28d": 74.3,
     "latest_hrv": null,
     "latest_rhr": null,
-    "acwr": 1.05,
+    "acwr": 1.17,
     "acwr_interpretation": "optimal",
-    "monotony": 0.75,
+    "monotony": 0.82,
     "monotony_interpretation": "normal",
     "primary_sport": "cycling",
-    "primary_sport_monotony": 0.75,
-    "primary_sport_tss_7d": 477.0,
-    "effective_monotony": 0.75,
+    "primary_sport_monotony": 0.82,
+    "primary_sport_tss_7d": 533.0,
+    "effective_monotony": 0.82,
     "multi_sport_detected": false,
-    "strain": 358.0,
-    "stress_tolerance": 4.8,
+    "strain": 437.0,
+    "stress_tolerance": 5.3,
     "load_recovery_ratio": null,
-    "tss_7d_total": 477.0,
-    "tss_28d_total": 1813.0,
+    "tss_7d_total": 533.0,
+    "tss_28d_total": 1820.0,
     "zone_distribution_7d": {
-      "z1_hours": 2.45,
-      "z2_hours": 4.23,
-      "z3_hours": 1.06,
-      "z4_plus_hours": 1.42,
-      "total_hours": 9.16
+      "z1_hours": 2.82,
+      "z2_hours": 3.33,
+      "z3_hours": 1.1,
+      "z4_plus_hours": 1.81,
+      "total_hours": 9.06
     },
-    "grey_zone_percentage": 11.6,
+    "grey_zone_percentage": 12.2,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 15.5,
+    "quality_intensity_percentage": 20.0,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.73,
+    "polarisation_index": 0.68,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
-    "hard_days_this_week": 2,
+    "hard_days_this_week": 3,
     "hard_days_note": "Zone ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. Cumulative thresholds per Seiler/Foster \u2014 higher zones need less time to qualify as hard",
     "seiler_tid_7d": {
-      "z1_seconds": 24055,
-      "z2_seconds": 3812,
-      "z3_seconds": 5113,
-      "z1_pct": 72.9,
-      "z2_pct": 11.6,
-      "z3_pct": 15.5,
-      "polarization_index": 1.99,
-      "classification": "Pyramidal"
+      "z1_seconds": 22145,
+      "z2_seconds": 3968,
+      "z3_seconds": 6508,
+      "z1_pct": 67.9,
+      "z2_pct": 12.2,
+      "z3_pct": 20.0,
+      "polarization_index": 2.05,
+      "classification": "Polarized"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 24055,
-      "z2_seconds": 3812,
-      "z3_seconds": 5113,
-      "z1_pct": 72.9,
-      "z2_pct": 11.6,
-      "z3_pct": 15.5,
-      "polarization_index": 1.99,
-      "classification": "Pyramidal",
+      "z1_seconds": 22145,
+      "z2_seconds": 3968,
+      "z3_seconds": 6508,
+      "z1_pct": 67.9,
+      "z2_pct": 12.2,
+      "z3_pct": 20.0,
+      "polarization_index": 2.05,
+      "classification": "Polarized",
       "sport": "cycling"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 91444,
-      "z2_seconds": 12294,
-      "z3_seconds": 19407,
-      "z1_pct": 74.3,
+      "z1_seconds": 91642,
+      "z2_seconds": 12375,
+      "z3_seconds": 19128,
+      "z1_pct": 74.4,
       "z2_pct": 10.0,
-      "z3_pct": 15.8,
-      "polarization_index": 2.07,
+      "z3_pct": 15.5,
+      "polarization_index": 2.06,
       "classification": "Polarized"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 91444,
-      "z2_seconds": 12294,
-      "z3_seconds": 19407,
-      "z1_pct": 74.3,
+      "z1_seconds": 91642,
+      "z2_seconds": 12375,
+      "z3_seconds": 19128,
+      "z1_pct": 74.4,
       "z2_pct": 10.0,
-      "z3_pct": 15.8,
-      "polarization_index": 2.07,
+      "z3_pct": 15.5,
+      "polarization_index": 2.06,
       "classification": "Polarized",
       "sport": "cycling"
     },
@@ -167,18 +157,18 @@
         "mean_decoupling_28d": 1.15,
         "high_drift_count_7d": 0,
         "high_drift_count_28d": 0,
-        "qualifying_sessions_7d": 1,
+        "qualifying_sessions_7d": 0,
         "qualifying_sessions_28d": 3,
         "trend": null,
         "note": "Steady-state power sessions only (VI <= 1.05, VI > 0, >= 90min, power data). Negative decoupling = strong durability. Trend compares 7d vs 28d mean (+/-1% = stable)."
       },
       "tid_comparison": {
-        "classification_7d": "Pyramidal",
+        "classification_7d": "Polarized",
         "classification_28d": "Polarized",
-        "pi_7d": 1.99,
-        "pi_28d": 2.07,
-        "pi_delta": -0.08,
-        "drift": "acute_depolarization",
+        "pi_7d": 2.05,
+        "pi_28d": 2.06,
+        "pi_delta": -0.01,
+        "drift": "consistent",
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
@@ -188,24 +178,24 @@
       "completed_days": 5,
       "matched_days": 5,
       "planned_dates": [
-        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "completed_dates": [
         "2026-12-05",
         "2026-12-06",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10"
-      ],
-      "completed_dates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-08",
-        "2026-12-09"
       ]
     },
     "phase_detected": "Taper",
     "phase_triggers": [
-      "TSB 7.51 positive",
+      "TSB 3.88 positive",
       "CTL stable/declining"
     ],
     "seasonal_context": "Off-season / Transition",
@@ -229,7 +219,7 @@
     "p_max": 934,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-10T10:44:20.572495",
+    "calculation_timestamp": "2026-12-11T03:55:31.544252",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 6,
@@ -237,14 +227,65 @@
       "activities_28d": 20,
       "planned_workouts_7d": 6,
       "ftp_history_days": {
-        "indoor": 296,
-        "outdoor": 296
+        "indoor": 297,
+        "outdoor": 297
       }
     }
   },
   "recent_activities": [
     {
       "id": "activity_1",
+      "date": "2026-12-10T20:19:45",
+      "type": "VirtualRide",
+      "name": "IntervalCoach - 8x3 VO2max\u95f4\u6b47",
+      "duration_hours": 1.4,
+      "distance_km": 43.62,
+      "tss": 111,
+      "intensity_factor": 89.0,
+      "avg_power": 149,
+      "normalized_power": 178,
+      "avg_hr": 148,
+      "max_hr": 183,
+      "avg_cadence": 85.21515,
+      "avg_speed": 31.1,
+      "max_speed": 38.7,
+      "avg_pace": null,
+      "avg_temp": 16.99544,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 749.4,
+      "calories": 862,
+      "carbs_used": 214,
+      "carbs_ingested": null,
+      "variability_index": 1.1946309,
+      "decoupling": 8.692418,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 1824,
+          "z2_time": 1713,
+          "z3_time": 270,
+          "z4_time": 562,
+          "z5_time": 342,
+          "z6_time": 332,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 1424,
+          "z2_time": 2068,
+          "z3_time": 156,
+          "z4_time": 21,
+          "z5_time": 839,
+          "z6_time": 527,
+          "z7_time": 8
+        }
+      }
+    },
+    {
+      "id": "activity_2",
       "date": "2026-12-09T21:03:58",
       "type": "VirtualRide",
       "name": "IntervalCoach - \u4e3b\u52a8\u6062\u590d",
@@ -295,7 +336,7 @@
       }
     },
     {
-      "id": "activity_2",
+      "id": "activity_3",
       "date": "2026-12-08T18:54:19",
       "type": "VirtualRide",
       "name": "IntervalCoach - 3x10 \u9608\u503c\u95f4\u6b47",
@@ -346,7 +387,7 @@
       }
     },
     {
-      "id": "activity_3",
+      "id": "activity_4",
       "date": "2026-12-06T13:09:27",
       "type": "Ride",
       "name": "Training Session",
@@ -397,7 +438,7 @@
       }
     },
     {
-      "id": "activity_4",
+      "id": "activity_5",
       "date": "2026-12-06T12:51:36",
       "type": "Ride",
       "name": "Training Session",
@@ -448,7 +489,7 @@
       }
     },
     {
-      "id": "activity_5",
+      "id": "activity_6",
       "date": "2026-12-05T22:04:29",
       "type": "VirtualRide",
       "name": "IntervalCoach - \u8010\u529b\u52a0\u901f",
@@ -497,75 +538,9 @@
           "z7_time": 0
         }
       }
-    },
-    {
-      "id": "activity_6",
-      "date": "2026-12-04T12:16:35",
-      "type": "VirtualRide",
-      "name": "\u6709\u6c27",
-      "duration_hours": 1.5,
-      "distance_km": 44.26,
-      "tss": 55,
-      "intensity_factor": 60.5,
-      "avg_power": 121,
-      "normalized_power": 121,
-      "avg_hr": 126,
-      "max_hr": 139,
-      "avg_cadence": 82.399704,
-      "avg_speed": 29.5,
-      "max_speed": 30.4,
-      "avg_pace": null,
-      "avg_temp": 16.430132,
-      "weather": null,
-      "humidity": null,
-      "wind_speed": null,
-      "work_kj": 655.0,
-      "calories": 776,
-      "carbs_used": 129,
-      "carbs_ingested": null,
-      "variability_index": 1.0,
-      "decoupling": -0.40038505,
-      "elevation_m": null,
-      "feel": null,
-      "rpe": null,
-      "zone_distribution": {
-        "hr_zones": {
-          "z1_time": 5139,
-          "z2_time": 0,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        },
-        "power_zones": {
-          "z1_time": 89,
-          "z2_time": 5313,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        }
-      }
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-04",
-      "weight_kg": null,
-      "resting_hr": 60,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": 8.39,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
     {
       "date": "2026-12-05",
       "weight_kg": null,
@@ -644,6 +619,21 @@
     {
       "date": "2026-12-10",
       "weight_kg": null,
+      "resting_hr": 107,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": 6.64,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": 44.57
+    },
+    {
+      "date": "2026-12-11",
+      "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -660,15 +650,6 @@
   "planned_workouts": [
     {
       "id": "event_1",
-      "date": "2026-12-10T09:00:00",
-      "name": "Planned Workout",
-      "type": "WORKOUT",
-      "description": "Warmup\n- 11m ramp 93-155w 85rpm\n- Primer 1 1m 233w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 233w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Endurance 85rpm 11m 134-155w 85rpm\n\n8x\n- VO2max 100rpm 3m 218-247w 100rpm\n- Recovery 3m 113w\n\nRecovery\n- Endurance 85rpm 8m 134-155w 85rpm\n\nCooldown\n- 9m ramp 134-93w\n\n[Watts @ FTP 206]",
-      "planned_tss": 111,
-      "duration_hours": 0.0
-    },
-    {
-      "id": "event_2",
       "date": "2026-12-11T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -677,16 +658,16 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_3",
+      "id": "event_2",
       "date": "2026-12-12T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
       "description": "Warmup\n- 15m ramp 45-65% 85rpm\n\nMain Set\n- Settle In 85rpm 15m 65-70% 85rpm\n- Steady 88rpm 200m 70% 88rpm\n\nCooldown\n- 10m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:longAerobic \u00b7 v:1]",
-      "planned_tss": 187,
+      "planned_tss": 188,
       "duration_hours": 0.0
     },
     {
-      "id": "event_4",
+      "id": "event_3",
       "date": "2026-12-13T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -695,16 +676,16 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_5",
+      "id": "event_4",
       "date": "2026-12-15T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "Warmup\n- 8m ramp 93-155w 85rpm\n- Primer 1 1m 202w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 202w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Endurance 9m 134-155w 85rpm\n- Threshold 1 12m 100% 90rpm\n- Recovery 5m 113w\n- Threshold 2 12m 100% 90rpm\n- Recovery 5m 113w\n- Threshold 3 12m 100% 95rpm\n- Endurance 9m 134-155w 85rpm\n\nCooldown\n- 8m ramp 134-93w\n\n[Athlete moved - was plan: Build \u00b7 type:threshold2x20 \u00b7 v:1]\n\n[Watts @ FTP 206]",
-      "planned_tss": 101,
+      "description": "Warmup\n- 8m ramp 93-155w 85rpm\n- Endurance 50m 134-155w 85rpm\n- Primer 1 1m 202w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 202w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Threshold 1 12m 100% 90rpm\n- Recovery 5m 113w\n- Threshold 2 12m 100% 90rpm\n- Recovery 5m 113w\n- Threshold 3 12m 100% 95rpm\n\nCooldown\n- 8m ramp 134-93w\n\n[Athlete moved - was plan: Build \u00b7 type:threshold2x20 \u00b7 v:1]\n\n[Watts @ FTP 206]",
+      "planned_tss": 129,
       "duration_hours": 0.0
     },
     {
-      "id": "event_6",
+      "id": "event_5",
       "date": "2026-12-16T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -713,16 +694,16 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_7",
+      "id": "event_6",
       "date": "2026-12-17T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "Warmup\n- 11m ramp 93-155w 85rpm\n- Primer 1 1m 187w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 187w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Endurance 85rpm 3m 134-155w 85rpm\n- Sweet Spot 1 90rpm 18m 181-190w 90rpm\n- Recovery 3m 113w\n- Sweet Spot 2 90rpm 18m 183-192w 90rpm\n- Recovery 3m 113w\n- Sweet Spot 3 90rpm 18m 185-194w 90rpm\n- Endurance 85rpm 4m 134-155w 85rpm\n\nCooldown\n- 9m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:sweetSpot \u00b7 v:1]\n\n[Watts @ FTP 206]",
-      "planned_tss": 103,
+      "description": "Warmup\n- 9m ramp 93-155w 85rpm\n- Primer 1 1m 187w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 187w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Endurance 85rpm 10m 134-155w 85rpm\n- 30m 90%\n- Recovery 3m 113w\n- 30m 90%\nCooldown\n- 8m ramp 134-93w\n\n[Watts @ FTP 206]",
+      "planned_tss": 109,
       "duration_hours": 0.0
     },
     {
-      "id": "event_8",
+      "id": "event_7",
       "date": "2026-12-18T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -731,7 +712,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_9",
+      "id": "event_8",
       "date": "2026-12-19T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -740,25 +721,25 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_10",
+      "id": "event_9",
       "date": "2026-12-20T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "- 3m ramp 93-155w\n\n- 114m 155w\n\n- 3m ramp 155-93w\n\n[Weekly Plan - Build \u00b7 type:lib:47 \u00b7 v:1]\n\n[Watts @ FTP 206]",
-      "planned_tss": 112,
+      "description": "Warmup\n- 9m ramp 93-155w 85rpm\n\nMain Set\n- Endurance 85rpm 5m 134-155w 85rpm\n- VO2max Blowout 100rpm 5m 218-247w 100rpm\n- Recovery 10m 113w\n- All-out 20min effort 90rpm 20m freeride\n- Endurance 85rpm 5m 134-155w 85rpm\n\nCooldown\n- 6m ramp 134-93w\n\n**Protocol: 20-Minute Test**\n1. Warm up thoroughly (15-20 minutes including some hard efforts)\n2. Perform a 20-minute all-out time trial effort\n3. Aim for the highest sustainable power you can hold\n4. Your FTP = 95% of your average power for the 20 minutes\n5. Pace conservatively - start slightly below target and build\n\n**Note:** The 20-minute effort in this workout is set as a Zwift FreeRide / non-ERG step, so your trainer will release ERG mode for that block. Push your true all-out effort \u2014 your best 20-min power sets the FTP estimate.\n\n\n[Weekly Plan - Build \u00b7 type:ftpTest \u00b7 v:1]\n\n[Watts @ FTP 206]",
+      "planned_tss": 47,
       "duration_hours": 0.0
     },
     {
-      "id": "event_11",
+      "id": "event_10",
       "date": "2026-12-22T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
-      "description": "Warmup\n- 12m ramp 93-155w 85rpm\n- Primer 1 1m 200w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 200w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Endurance 85rpm 20m 134-155w 85rpm\n- Threshold 1 92rpm 15m 196-206w 92rpm\n- Recovery 5m 113w\n- Threshold 2 92rpm 15m 196-206w 92rpm\n- Recovery 5m 113w\n- Threshold 3 92rpm 15m 196-206w 92rpm\n- Endurance 85rpm 20m 134-155w 85rpm\n\nCooldown\n- 10m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:thresholdRepeats \u00b7 v:1]\n\n[Watts @ FTP 206]",
+      "description": "Warmup\n- 12m ramp 93-155w 85rpm\n- Endurance 85rpm 40m 134-155w 85rpm\n- Primer 1 1m 200w 90rpm\n- Primer recovery 30s 113w\n- Primer 2 1m 200w 90rpm\n- Primer recovery 30s 113w\n\nMain Set\n- Threshold 1 92rpm 15m 196-206w 92rpm\n- Recovery 5m 113w\n- Threshold 2 92rpm 15m 196-206w 92rpm\n- Recovery 5m 113w\n- Threshold 3 92rpm 15m 196-206w 92rpm\n\nCooldown\n- 10m ramp 134-93w\n\n[Weekly Plan - Build \u00b7 type:thresholdRepeats \u00b7 v:1]\n\n[Watts @ FTP 206]",
       "planned_tss": 136,
       "duration_hours": 0.0
     },
     {
-      "id": "event_12",
+      "id": "event_11",
       "date": "2026-12-23T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -767,7 +748,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_13",
+      "id": "event_12",
       "date": "2026-12-24T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -776,7 +757,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_14",
+      "id": "event_13",
       "date": "2026-12-25T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -785,7 +766,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_15",
+      "id": "event_14",
       "date": "2026-12-26T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -794,7 +775,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_16",
+      "id": "event_15",
       "date": "2026-12-27T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -803,7 +784,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_17",
+      "id": "event_16",
       "date": "2026-12-29T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -812,7 +793,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_18",
+      "id": "event_17",
       "date": "2026-12-30T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -821,20 +802,29 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_19",
+      "id": "event_18",
       "date": "2026-12-31T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
       "description": "Warmup\n- 11m ramp 93-144w 85rpm\n\nMain Set\n4x\n- High Cadence 100rpm 7m 144w 100rpm\n- Low Cadence 70rpm 7m 144w 70rpm\n\nCooldown\n- 8m ramp 134-93w\n\n\n[Weekly Plan - Recovery \u00b7 type:enduranceCadence \u00b7 v:1]\n\n[Watts @ FTP 206]",
       "planned_tss": 57,
       "duration_hours": 0.0
+    },
+    {
+      "id": "event_19",
+      "date": "2027-01-01T09:00:00",
+      "name": "Planned Workout",
+      "type": "WORKOUT",
+      "description": "Warmup\n- 11m ramp 93-130w 85rpm\n\nMain Set\n- Low 85rpm 38m 130w 85rpm\n- Cruise 88rpm 18m 130-140w 88rpm\n\nCooldown\n- 8m ramp 134-93w\n\n[Weekly Plan - Recovery \u00b7 type:enduranceFatMax \u00b7 v:1]\n\n[Watts @ FTP 206]",
+      "planned_tss": 48,
+      "duration_hours": 0.0
     }
   ],
   "weekly_summary": {
-    "total_training_hours": 9.16,
-    "total_tss": 477,
+    "total_training_hours": 9.06,
+    "total_tss": 533,
     "activities_count": 6,
     "avg_hrv": null,
-    "avg_resting_hr": 70.5
+    "avg_resting_hr": 78.3
   }
 }
