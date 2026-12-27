@@ -5,14 +5,14 @@
     "extended_data_note": "ACWR and baselines calculated from 28 days of data",
     "capability_metrics_note": "The 'capability' block in derived_metrics contains durability trend (aggregate decoupling 7d/28d) and TID comparison (7d vs 28d distribution drift). These measure HOW the athlete expresses fitness, not just load. Use these for coaching context alongside traditional load metrics. Durability trend direction matters more than absolute values.",
     "quick_stats": {
-      "total_training_hours": 4.41,
-      "total_activities": 3,
-      "total_tss": 246
+      "total_training_hours": 2.41,
+      "total_activities": 2,
+      "total_tss": 148
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-26T22:28:19.667108",
+    "last_updated": "2026-12-27T01:50:53.955573",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.4.0"
@@ -20,10 +20,10 @@
   "alerts": [
     {
       "metric": "acwr",
-      "value": 0.57,
+      "value": 0.34,
       "severity": "alarm",
       "threshold": "0.75 / 1.35",
-      "context": "ACWR 0.57 outside safe range. Injury/overreach risk elevated.",
+      "context": "ACWR 0.34 outside safe range. Injury/overreach risk elevated.",
       "persistence_days": null,
       "tier": 2
     },
@@ -40,15 +40,15 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-04",
-    "age_days": 83,
+    "age_days": 84,
     "total_months": 28,
     "history_confidence": "high"
   },
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 4.41,
-    "total_activities": 3,
+    "total_duration_decimal_hours": 2.41,
+    "total_activities": 2,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 1.24,
@@ -57,35 +57,35 @@
         "distance_km": 35.1
       },
       "VirtualRide": {
-        "duration_decimal_hours": 3.17,
-        "count": 2,
-        "tss": 182,
-        "distance_km": 99.4
+        "duration_decimal_hours": 1.17,
+        "count": 1,
+        "tss": 84,
+        "distance_km": 37.3
       }
     }
   },
   "current_status": {
     "fitness": {
-      "ctl": 66.77,
-      "atl": 48.69,
-      "tsb": 18.08,
-      "ramp_rate": -5.85,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 65.2,
+      "atl": 42.21,
+      "tsb": 22.99,
+      "ramp_rate": -5.71,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "ftp_outdoor": 206,
       "ftp_indoor": 200,
-      "eftp": 204.8,
+      "eftp": 204.6,
       "lthr": 174,
       "max_hr": 193,
-      "w_prime": 17586,
+      "w_prime": 17568,
       "w_prime_kj": 17.6,
-      "p_max": 924,
+      "p_max": 923,
       "vo2max": null
     },
     "current_metrics": {
       "weight_kg": 67.0,
-      "resting_hr": 58,
+      "resting_hr": 54,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null
@@ -94,58 +94,58 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 65.2,
+    "rhr_baseline_7d": 64.5,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 78.3,
+    "rhr_baseline_28d": 78,
     "latest_hrv": null,
     "latest_rhr": null,
-    "acwr": 0.57,
+    "acwr": 0.34,
     "acwr_interpretation": "undertraining",
-    "monotony": 0.78,
+    "monotony": 0.58,
     "monotony_interpretation": "normal",
     "primary_sport": "cycling",
-    "primary_sport_monotony": 0.78,
-    "primary_sport_tss_7d": 246.0,
-    "effective_monotony": 0.78,
+    "primary_sport_monotony": null,
+    "primary_sport_tss_7d": 148.0,
+    "effective_monotony": 0.58,
     "multi_sport_detected": false,
-    "strain": 192.0,
-    "stress_tolerance": 2.5,
+    "strain": 86.0,
+    "stress_tolerance": 1.5,
     "load_recovery_ratio": null,
-    "tss_7d_total": 246.0,
+    "tss_7d_total": 148.0,
     "tss_28d_total": 1737.0,
     "zone_distribution_7d": {
-      "z1_hours": 0.62,
-      "z2_hours": 2.73,
-      "z3_hours": 0.41,
+      "z1_hours": 0.61,
+      "z2_hours": 0.85,
+      "z3_hours": 0.31,
       "z4_plus_hours": 0.65,
-      "total_hours": 4.41
+      "total_hours": 2.41
     },
-    "grey_zone_percentage": 9.3,
+    "grey_zone_percentage": 12.7,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 14.7,
+    "quality_intensity_percentage": 26.9,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.76,
+    "polarisation_index": 0.6,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 2,
     "hard_days_note": "Zone ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. Cumulative thresholds per Seiler/Foster \u2014 higher zones need less time to qualify as hard",
     "seiler_tid_7d": {
-      "z1_seconds": 12064,
-      "z2_seconds": 1485,
-      "z3_seconds": 2335,
-      "z1_pct": 76.0,
-      "z2_pct": 9.3,
-      "z3_pct": 14.7,
-      "polarization_index": 2.08,
+      "z1_seconds": 5248,
+      "z2_seconds": 1099,
+      "z3_seconds": 2333,
+      "z1_pct": 60.5,
+      "z2_pct": 12.7,
+      "z3_pct": 26.9,
+      "polarization_index": 2.11,
       "classification": "Polarized"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 12064,
-      "z2_seconds": 1485,
-      "z3_seconds": 2335,
-      "z1_pct": 76.0,
-      "z2_pct": 9.3,
-      "z3_pct": 14.7,
-      "polarization_index": 2.08,
+      "z1_seconds": 5248,
+      "z2_seconds": 1099,
+      "z3_seconds": 2333,
+      "z1_pct": 60.5,
+      "z2_pct": 12.7,
+      "z3_pct": 26.9,
+      "polarization_index": 2.11,
       "classification": "Polarized",
       "sport": "cycling"
     },
@@ -176,7 +176,7 @@
         "mean_decoupling_28d": 1.23,
         "high_drift_count_7d": 0,
         "high_drift_count_28d": 0,
-        "qualifying_sessions_7d": 1,
+        "qualifying_sessions_7d": 0,
         "qualifying_sessions_28d": 5,
         "trend": null,
         "note": "Steady-state power sessions only (VI <= 1.05, VI > 0, >= 90min, power data). Negative decoupling = strong durability. Trend compares 7d vs 28d mean (+/-1% = stable)."
@@ -184,34 +184,34 @@
       "tid_comparison": {
         "classification_7d": "Polarized",
         "classification_28d": "Pyramidal",
-        "pi_7d": 2.08,
+        "pi_7d": 2.11,
         "pi_28d": 1.88,
-        "pi_delta": 0.2,
+        "pi_delta": 0.23,
         "drift": "shifting",
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.4,
+    "consistency_index": 0.33,
     "consistency_details": {
-      "planned_days": 5,
-      "completed_days": 3,
+      "planned_days": 6,
+      "completed_days": 2,
       "matched_days": 2,
       "planned_dates": [
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "completed_dates": [
-        "2026-12-20",
         "2026-12-22",
         "2026-12-26"
       ]
     },
     "phase_detected": "Recovery",
     "phase_triggers": [
-      "TSB 18.08 > +10"
+      "TSB 22.99 > +10"
     ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
@@ -228,22 +228,22 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 204.8,
-    "w_prime": 17586,
+    "eftp": 204.6,
+    "w_prime": 17568,
     "w_prime_kj": 17.6,
-    "p_max": 924,
+    "p_max": 923,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-26T22:28:19.666533",
+    "calculation_timestamp": "2026-12-27T01:50:53.954993",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 6,
-      "activities_7d": 3,
+      "activities_7d": 2,
       "activities_28d": 21,
-      "planned_workouts_7d": 5,
+      "planned_workouts_7d": 6,
       "ftp_history_days": {
-        "indoor": 312,
-        "outdoor": 312
+        "indoor": 313,
+        "outdoor": 313
       }
     }
   },
@@ -349,75 +349,9 @@
           "z7_time": 0
         }
       }
-    },
-    {
-      "id": "activity_3",
-      "date": "2026-12-20T19:29:52",
-      "type": "VirtualRide",
-      "name": "IntervalCoach - \u8010\u529b\u9ad8\u8e0f\u9891",
-      "duration_hours": 2.0,
-      "distance_km": 62.1,
-      "tss": 98,
-      "intensity_factor": 70.0,
-      "avg_power": 140,
-      "normalized_power": 140,
-      "avg_hr": 134,
-      "max_hr": 143,
-      "avg_cadence": 88.90117,
-      "avg_speed": 31.0,
-      "max_speed": 32.2,
-      "avg_pace": null,
-      "avg_temp": 14.977512,
-      "weather": null,
-      "humidity": null,
-      "wind_speed": null,
-      "work_kj": 1012.7,
-      "calories": 1174,
-      "carbs_used": 186,
-      "carbs_ingested": null,
-      "variability_index": 1.0,
-      "decoupling": 1.4994569,
-      "elevation_m": null,
-      "feel": null,
-      "rpe": null,
-      "zone_distribution": {
-        "hr_zones": {
-          "z1_time": 7024,
-          "z2_time": 180,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        },
-        "power_zones": {
-          "z1_time": 57,
-          "z2_time": 6759,
-          "z3_time": 386,
-          "z4_time": 2,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        }
-      }
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-20",
-      "weight_kg": null,
-      "resting_hr": 58,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": 5.32,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
     {
       "date": "2026-12-21",
       "weight_kg": null,
@@ -496,6 +430,21 @@
     {
       "date": "2026-12-26",
       "weight_kg": null,
+      "resting_hr": 54,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": 4.92,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
+    },
+    {
+      "date": "2026-12-27",
+      "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -512,15 +461,6 @@
   "planned_workouts": [
     {
       "id": "event_1",
-      "date": "2026-12-26T09:00:00",
-      "name": "Planned Workout",
-      "type": "WORKOUT",
-      "description": "Warmup\n- 15^ \u4eca\u5929\u7528\u8f7b\u677e\u8010\u529b\u9a91\u884c\u7167\u987e\u6062\u590d\u3002\u4f60\u4f1a\u7a33\u7a33\u79ef\u7d2f\u6709\u6c27\u57fa\u7840\u3002 6m ramp 90-130w 85rpm\n\nMain Set\n- Steady 88rpm 5^ \u6709\u6c27\u57fa\u7840\uff1a\u4fdd\u6301\u80fd\u6491\u4e00\u6574\u5929\u7684\u8282\u594f 120^ \u8f7b\u677e\u8e29\u8e0f\uff0c\u5e2e\u52a9\u8eab\u4f53\u6062\u590d 240^ \u653e\u677e\u80a9\u9888\uff0c\u4fdd\u6301\u547c\u5438\u987a\u7545 2m 128-136w 88rpm\n- High Cadence 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 1m 122-130w 100rpm\n- Steady 88rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 1m 128-136w 88rpm\n- Surge 95rpm 5^ \u77ed\u6682\u51b2\u523a\uff1a\u63d0\u8d77\u6765\uff0c\u518d\u7a33\u7a33\u56de\u843d 25s 146-154w 95rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 120^ \u987a\u7740\u8212\u670d\u8282\u594f\uff0c\u5e73\u7a33\u524d\u884c 2m 128-136w 88rpm\n- High Cadence 100rpm 5^ \u8f6c\u8d77\u6765\uff0c\u5750\u57ab\u4e0a\u4fdd\u6301\u653e\u677e 1m 122-130w 100rpm\n- Steady 88rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 1m 128-136w 88rpm\n- Surge 95rpm 5^ \u63d0\u4e0a\u53bb\uff0c\u4e00\u5206\u949f\u7206\u53d1 25s 146-154w 95rpm\n- Steady 88rpm 5^ \u4fdd\u6301\u8e0f\u9891\u5706\u6da6\u3001\u653e\u677e 120^ \u8f7b\u677e\u4e0d\u677e\u6563\uff0c\u8e0f\u9891\u81ea\u7136 240^ \u5706\u6da6\u7684\u8e0f\u9891\uff0c\u653e\u677e\u7684\u63e1\u628a 2m 134-142w 88rpm\n- High Cadence 100rpm 5^ \u5feb\u901f\u53cc\u811a\uff0c\u4e0a\u8eab\u5b89\u9759 1m 128-136w 100rpm\n- Steady 88rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 1m 134-142w 88rpm\n- Surge 95rpm 5^ \u51b2\u523a\uff1a\u8df3\u51fa\u8282\u594f\uff0c\u518d\u7acb\u523b\u56de\u5f52 25s 152-160w 95rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 120^ \u8fd9\u662f\u4e3a\u8270\u96be\u7684\u65e5\u5b50\u6253\u9020\u5f15\u64ce 2m 134-142w 88rpm\n- High Cadence 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 1m 128-136w 100rpm\n- Steady 88rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 1m 134-142w 88rpm\n- Surge 95rpm 5^ \u77ed\u6682\u51b2\u523a\uff1a\u63d0\u8d77\u6765\uff0c\u518d\u7a33\u7a33\u56de\u843d 25s 152-160w 95rpm\n- Steady 88rpm 5^ \u4fdd\u6301\u8e0f\u9891\u5706\u6da6\u3001\u653e\u677e 120^ \u5bf9\u8bdd\u5f0f\u914d\u901f\uff0c\u4fdd\u6301\u4f4f 240^ \u8fd9\u91cc\u65e0\u9700\u8ffd\u8d76\uff0c\u53ea\u7ba1\u4fdd\u6301\u8282\u594f 2m 142-150w 88rpm\n- High Cadence 100rpm 5^ \u8f6c\u8d77\u6765\uff0c\u5750\u57ab\u4e0a\u4fdd\u6301\u653e\u677e 1m 136-144w 100rpm\n- Steady 88rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 1m 142-150w 88rpm\n- Surge 95rpm 5^ \u63d0\u4e0a\u53bb\uff0c\u4e00\u5206\u949f\u7206\u53d1 25s 160-168w 95rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 120^ \u6709\u6c27\u57fa\u7840\uff0c\u4e00\u5206\u949f\u4e00\u5206\u949f\u5730\u79ef\u7d2f 2m 142-150w 88rpm\n- High Cadence 100rpm 5^ \u5feb\u901f\u53cc\u811a\uff0c\u4e0a\u8eab\u5b89\u9759 1m 136-144w 100rpm\n- Steady 88rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 1m 142-150w 88rpm\n- Surge 95rpm 5^ \u51b2\u523a\uff1a\u8df3\u51fa\u8282\u594f\uff0c\u518d\u7acb\u523b\u56de\u5f52 25s 160-168w 95rpm\n- Steady 88rpm 5^ \u4fdd\u6301\u8e0f\u9891\u5706\u6da6\u3001\u653e\u677e 120^ \u653e\u677e\u9762\u90e8\uff0c\u653e\u677e\u53cc\u624b 240^ \u5728\u8f66\u4e0a\u7684\u65f6\u95f4\u624d\u662f\u91cd\u70b9 2m 138-146w 88rpm\n- High Cadence 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 1m 132-140w 100rpm\n- Steady 88rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 1m 138-146w 88rpm\n- Surge 95rpm 5^ \u77ed\u6682\u51b2\u523a\uff1a\u63d0\u8d77\u6765\uff0c\u518d\u7a33\u7a33\u56de\u843d 25s 156-164w 95rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 120^ \u8f7b\u677e\u9a91\u884c\u4e5f\u662f\u4e00\u79cd\u6280\u5de7\uff0c\u9a91\u597d\u5b83 2m 138-146w 88rpm\n- High Cadence 100rpm 5^ \u8f6c\u8d77\u6765\uff0c\u5750\u57ab\u4e0a\u4fdd\u6301\u653e\u677e 1m 132-140w 100rpm\n- Steady 88rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 1m 138-146w 88rpm\n- Surge 95rpm 5^ \u63d0\u4e0a\u53bb\uff0c\u4e00\u5206\u949f\u7206\u53d1 25s 156-164w 95rpm\n\nCooldown\n- 10^ \u4f60\u7ec3\u5230\u4e86\u5e73\u7a33\u7684\u6709\u6c27\u8010\u529b\u3002\u653e\u677e\u6536\u5c3e\uff0c\u5e26\u7740\u8f7b\u5feb\u5fc3\u60c5\u79bb\u5f00\u3002 4m ramp 130-90w\n\n[Weekly Plan - Recovery \u00b7 type:endurance \u00b7 v:1]\n\n[Watts @ FTP 200 \u00b12.5%]",
-      "planned_tss": 35,
-      "duration_hours": 0.0
-    },
-    {
-      "id": "event_2",
       "date": "2026-12-27T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -529,7 +469,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_3",
+      "id": "event_2",
       "date": "2026-12-29T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -538,7 +478,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_4",
+      "id": "event_3",
       "date": "2026-12-30T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -547,7 +487,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_5",
+      "id": "event_4",
       "date": "2026-12-31T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -556,7 +496,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_6",
+      "id": "event_5",
       "date": "2027-01-01T00:00:00",
       "name": "Planned Workout",
       "type": "SEASON_START",
@@ -565,7 +505,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_7",
+      "id": "event_6",
       "date": "2027-01-01T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -574,7 +514,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_8",
+      "id": "event_7",
       "date": "2027-01-02T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -583,7 +523,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_9",
+      "id": "event_8",
       "date": "2027-01-03T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -592,7 +532,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_10",
+      "id": "event_9",
       "date": "2027-01-05T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -601,7 +541,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_11",
+      "id": "event_10",
       "date": "2027-01-06T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -610,7 +550,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_12",
+      "id": "event_11",
       "date": "2027-01-07T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -619,7 +559,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_13",
+      "id": "event_12",
       "date": "2027-01-08T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -628,7 +568,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_14",
+      "id": "event_13",
       "date": "2027-01-09T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -637,7 +577,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_15",
+      "id": "event_14",
       "date": "2027-01-10T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -646,7 +586,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_16",
+      "id": "event_15",
       "date": "2027-01-12T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -655,7 +595,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_17",
+      "id": "event_16",
       "date": "2027-01-13T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -664,7 +604,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_18",
+      "id": "event_17",
       "date": "2027-01-14T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -673,7 +613,7 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_19",
+      "id": "event_18",
       "date": "2027-01-15T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
@@ -682,20 +622,29 @@
       "duration_hours": 0.0
     },
     {
-      "id": "event_20",
+      "id": "event_19",
       "date": "2027-01-16T09:00:00",
       "name": "Planned Workout",
       "type": "WORKOUT",
       "description": "Warmup\n- \u4e0d\u8981\u54c7\u54c7\u53eb\uff0c\u8f7b\u677e\u5f00\u542f\u8010\u529b\u9a91\u884c\uff01 15^ \u4eca\u5929\u7a33\u7a33\u79ef\u7d2f\u6709\u6c27\u8010\u529b\u3002\u4f60\u4f1a\u7ec3\u51fa\u66f4\u6301\u4e45\u7684\u4ece\u5bb9\u3002 15m ramp 90-130w 85rpm\n\nMain Set\n- Steady 88rpm 5^ \u6709\u6c27\u57fa\u7840\uff1a\u4fdd\u6301\u80fd\u6491\u4e00\u6574\u5929\u7684\u8282\u594f 120^ \u8f7b\u677e\u8e29\u8e0f\uff0c\u4e3a\u8010\u529b\u7559\u529b 5m 132-140w 88rpm\n- High Cadence 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 3m 126-134w 100rpm\n- Steady 88rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 3m 132-140w 88rpm\n- Surge 95rpm 5^ \u77ed\u6682\u51b2\u523a\uff1a\u63d0\u8d77\u6765\uff0c\u518d\u7a33\u7a33\u56de\u843d 1m 150-158w 95rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 3m 132-140w 88rpm\n- Steady 88rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 120^ \u653e\u677e\u80a9\u9888\uff0c\u987a\u7545\u547c\u5438 240^ \u8f7b\u4e00\u70b9\uff0c\u8282\u594f\u66f4\u6301\u4e45 7m 136-144w 88rpm\n\n13x\n- High Cadence 100rpm 5^ \u8f6c\u8d77\u6765\uff0c\u5750\u57ab\u4e0a\u4fdd\u6301\u653e\u677e 3m 130-138w 100rpm\n- Steady 88rpm 3m 136-144w 88rpm\n- Surge 95rpm 1m 154-162w 95rpm\n- Steady 88rpm 5m 136-144w 88rpm\n\nMain Set\n- High Cadence 100rpm 5^ \u5feb\u901f\u53cc\u811a\uff0c\u4e0a\u8eab\u5b89\u9759 3m 130-138w 100rpm\n- Steady 88rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 3m 136-144w 88rpm\n- Surge 95rpm 5^ \u51b2\u523a\uff1a\u8df3\u51fa\u8282\u594f\uff0c\u518d\u7acb\u523b\u56de\u5f52 1m 154-162w 95rpm\n\nCooldown\n- \u7a33\u7a33\u5b8c\u6210\uff0c\u4eab\u53d7\u8f7b\u677e\u6536\u5c3e\uff01 10^ \u4f60\u7ec3\u5230\u4e86\u8010\u529b\u4e0e\u7a33\u5b9a\u3002\u5e26\u7740\u8fd9\u4efd\u8e0f\u5b9e\u7ee7\u7eed\u524d\u8fdb\uff01 10m ramp 130-90w\n\n[Weekly Plan - Build \u00b7 type:longAerobic \u00b7 v:1]\n\n[Watts @ FTP 200 \u00b12.5%]",
       "planned_tss": 164,
       "duration_hours": 0.0
+    },
+    {
+      "id": "event_20",
+      "date": "2027-01-17T09:00:00",
+      "name": "Planned Workout",
+      "type": "WORKOUT",
+      "description": "- 8m ramp 90-150w\n\n- 135m 142-150w\n\n- 8m ramp 150-90w\n\n[Weekly Plan - Build \u00b7 type:lib:lw_6ade9b2f54ff4fdaa4200c63a72b4dbc \u00b7 v:1]\n\n[Watts @ FTP 200 \u00b12.5%]",
+      "planned_tss": 130,
+      "duration_hours": 0.0
     }
   ],
   "weekly_summary": {
-    "total_training_hours": 4.41,
-    "total_tss": 246,
-    "activities_count": 3,
+    "total_training_hours": 2.41,
+    "total_tss": 148,
+    "activities_count": 2,
     "avg_hrv": null,
-    "avg_resting_hr": 65.2
+    "avg_resting_hr": 64.5
   }
 }
